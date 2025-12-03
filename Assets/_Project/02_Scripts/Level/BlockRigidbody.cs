@@ -55,7 +55,7 @@ namespace Supyrb
 				// Yes, we destroy the rigidbody sometimes :O
 				rb = gameObject.AddComponent<Rigidbody>();
 			}
-			rb.velocity = Vector3.zero;
+			rb.linearVelocity = Vector3.zero;
 			rb.angularVelocity = Vector3.zero;
 			rb.Sleep();
 		}

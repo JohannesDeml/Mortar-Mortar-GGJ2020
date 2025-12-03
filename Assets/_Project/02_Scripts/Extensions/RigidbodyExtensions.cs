@@ -20,11 +20,11 @@ public static class RigidbodyExtensions
 		}
 		
 		var mass = a.mass + b.mass;
-		var velocity = a.velocity * (a.mass / mass) + b.velocity * (b.mass / mass);
+		var velocity = a.linearVelocity * (a.mass / mass) + b.linearVelocity * (b.mass / mass);
 		var angularVelocity = a.angularVelocity * (a.mass / mass) + b.angularVelocity * (b.mass / mass);
 
 		a.mass = mass;
-		a.velocity = velocity;
+		a.linearVelocity = velocity;
 		a.angularVelocity = angularVelocity;
 		a.ResetCenterOfMass();
 	}
