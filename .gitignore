@@ -59,3 +59,4 @@ report.xml
 /Assets/Temp.meta
 /.sonarqube
 ProjectSettings/RiderScriptEditorPersistedState.asset
+.vscode
